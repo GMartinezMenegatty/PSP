@@ -111,29 +111,8 @@ nc -v localhost 8080
 
 ### Partida realizada
 
-```
-Identifícate con HOLA
-HOLA Juan
-OK Hola, Juan
-45
-MAYOR
-70
-MAYOR
-80
-MAYOR
-85
-MENOR
-83
-MENOR
-82
-MENOR
-81
-ACIERTO en 7 intentos
-RECORD
-Récord: 5 intentos (Ana)
-ADIOS
-OK Hasta luego
-```
+![partida netcat](captura/partida_nc.png)
+
 
 ### Resultado de la partida
 
